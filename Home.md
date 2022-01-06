@@ -1,5 +1,4 @@
 Welcome to the LearnWebhookTest wiki!
 
-testadfasndfas;fa
-afdafsaf
+removed the text junk
 
